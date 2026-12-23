@@ -123,4 +123,4 @@ sentence still lands on "sleep".
 ## Final line
 
 "I set five alarms. Overnight they formed a union and voted
-unanimously to let me sleep." (90 characters)
+unanimously to let me sleep." (87 characters)
