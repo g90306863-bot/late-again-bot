@@ -6,7 +6,10 @@ to entry.txt in the output directory.
 
 import os
 
-LINE = "I set five alarms. They formed a union and voted to let me sleep."
+LINE = (
+    "I set five alarms. Overnight they formed a union "
+    "and voted unanimously to let me sleep."
+)
 
 
 def main() -> None:

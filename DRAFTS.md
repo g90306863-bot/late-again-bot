@@ -68,3 +68,59 @@ their own (the alarms betray you, which is the relatable core), and
 "voted to let me sleep" lands as a final beat you can say to a boss
 with a straight face. Candidate 1 needs the listener to picture a
 hostage scene; candidate 6 needs no setup at all.
+
+## Round 2 — new candidates and sharpening
+
+New candidates, scored on the same 5 criteria:
+
+10. "Sorry, my bus was on time for once and I was emotionally
+    unprepared for that."
+    Fresh reversal (2), commute-relatable (3). "Emotionally
+    unprepared" is a soft landing (1, 5 medium).
+
+11. "I woke up at six, felt proud, and rewarded myself with two more
+    hours of sleep."
+    Honest and relatable (1, 3 strong). Twist is familiar
+    self-sabotage (2 medium). Crisp (4).
+
+12. "My neighbour's rooster retired and nobody told my body clock."
+    Specific (2), but roosters are not most readers' morning (3 weak).
+
+13. "I was on my way when my car asked for a software update. It
+    needed 40 minutes and my dignity."
+    Modern specific (2, 3). Two-part punchline splits the laugh (4).
+
+14. "Sorry — I put my shoes on the wrong feet, fixed it, and somehow
+    lost 20 minutes to the investigation."
+    Sayable (1, 5), small honest detail (3). "Investigation" is a
+    mild twist (2 medium).
+
+15. "My calendar said the meeting was at nine. My calendar is a liar
+    with a nice font."
+    Quotable (4, 5), boss-adjacent (3). Blaming the calendar is a
+    known shape (2 medium).
+
+Sharpening the round-1 winner (candidate 6):
+
+a. "I set five alarms. They formed a union and voted to let me sleep."
+   (original, 65 chars)
+b. "I set five alarms. Overnight they formed a union and voted
+   unanimously to let me sleep."
+c. "Five alarms, and they still unionised against me: unanimous vote
+   to let me sleep in."
+d. "My five alarms held a vote this morning. It was unanimous: I
+   should sleep in."
+
+Head-to-head: (c) front-loads the number but "unionised against me"
+is clunkier spoken aloud. (d) is clean but loses the speaker's own
+effort ("I set"), which is what makes the betrayal funny. Between
+(a) and (b): (a) is crisper, but (b)'s "overnight" gives the alarms
+a secret life while you slept, and "unanimously" is the sharp
+specific detail the brief rewards — all five agreed, no dissent, no
+appeal. Both added words earn their place, and the longer second
+sentence still lands on "sleep".
+
+## Final line
+
+"I set five alarms. Overnight they formed a union and voted
+unanimously to let me sleep." (90 characters)
